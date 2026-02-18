@@ -13,6 +13,10 @@
 
 Скачайте последний релиз из [Releases](https://github.com/ArthurPierce23/MTAdmin-Release/releases).
 
+### v4.0.1 (Hotfix)
+- Исправлена работа Ping в скомпилированном EXE (переход на shell=True)
+- Улучшено логирование загрузки цветовых тем
+
 ## Технологии
 
 - Python 3.10+
